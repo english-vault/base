@@ -1,0 +1,18 @@
+{
+  "cssTheme": "",
+  "interfaceFontFamily": "JetBrains Mono",
+  "textFontFamily": "JetBrains Mono",
+  "monospaceFontFamily": "",
+  "baseFontSize": 14,
+  "showViewHeader": true,
+  "showRibbon": true,
+  "accentColor": "",
+  "nativeMenus": true,
+  "enabledCssSnippets": [
+    "code-theme",
+    "quiz-generator-theme",
+    "no-wrap-code"
+  ],
+  "baseFontSizeAction": false,
+  "translucency": false
+}
